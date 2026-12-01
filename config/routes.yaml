@@ -49,6 +49,17 @@ noel_homepage:
     requirements:
         year: '\d+'
 
+noel_categorie:
+    path: /NOELCAT/{year}/{categorieFilter}/{etatFilter}
+    controller: App\Controller\Noel\NoelController::categorie
+    defaults:  
+        year: 2026
+        categorieFilter: 'BIJOUX' 
+        etatFilter: 'ALL' 
+        title: 'NOELCATEGORIE'
+    requirements:
+        year: '\d+'
+
 
 noel_trestel_homepage:
     path: /NOEL_TRESTEL/{year}
